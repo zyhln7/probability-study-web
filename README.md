@@ -40,9 +40,8 @@ npm run preview
 
 > **Windows PowerShell 提示**：若系统策略禁止运行 `npm.ps1`，请改用 `npm.cmd install` / `npm.cmd run dev` / `npm.cmd run build`。
 
-## 线上部署（Netlify）
+## 线上网页
 
-仓库已内置 [netlify.toml](netlify.toml) 与 [public/_redirects](public/_redirects)（`/* /index.html 200`）：
+https://inspiring-mandazi-90b698.netlify.app
 
-1. **推荐（Git 自动部署）**：登录 Netlify → *Add new site* → *Import an existing project* → 选择 GitHub 仓库 `zyhln7/probability-study-web` → 构建命令 `npm run build`、发布目录 `dist` → 点击 *Deploy*。此后每次 `git push` 到 `main` 都会自动重新部署。
-2. **手动拖拽（Netlify Drop）**：运行 `npm run build` 后，直接将本地生成的 `dist` 文件夹拖到 https://app.netlify.com/drop 即可发布。
+
