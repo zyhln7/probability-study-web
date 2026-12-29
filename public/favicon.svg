@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="prismFav" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#247866"/>
+      <stop offset="0.52" stop-color="#257CA3"/>
+      <stop offset="1" stop-color="#5B61BA"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#prismFav)"/>
+  <path d="M10 46C18 46 21 38 24.5 28C27 21 29.5 16 32 16C34.5 16 37 21 39.5 28C43 38 46 46 54 46" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="10" y1="46" x2="54" y2="46" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="16" r="3.6" fill="#FFFFFF"/>
+</svg>
